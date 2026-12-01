@@ -52,15 +52,15 @@ which generates the terrain and plots the three solution paths.
 The list below is catalogued from an initial review. Each item has an open question —
 no fixes yet.
 
-1. [[bug] Unreachable goal silently returns a path](ISSUE_1_URL)
-2. [[enhancement] Comparison uses step count, not accumulated cost](ISSUE_2_URL)
-3. [[question] Connectivity: is the grid 4- or 8-connected intentionally?](ISSUE_3_URL)
-4. [[enhancement] A* heuristic is barely more informed than Dijkstra](ISSUE_4_URL)
-5. [[performance] O(n²) neighbors search and O(n) BFS queue](ISSUE_5_URL)
-6. [[refactor] Dijkstra and A* share near-identical code; helpers are tripled](ISSUE_6_URL)
-7. [[reproducibility] No random seed; results cannot be reproduced](ISSUE_7_URL)
-8. [[bug] Minor defects: create_block crash, negative goal cost, unused parameter, stale docstring](ISSUE_8_URL)
-9. [[enhancement] Terrain generator lacks 2D coherence](ISSUE_9_URL)
+1. [[bug] Unreachable goal silently returns a path](https://github.com/Erick-GR/grid-planning-playground/issues/1)
+2. [[enhancement] Comparison uses step count, not accumulated cost](https://github.com/Erick-GR/grid-planning-playground/issues/2)
+3. [[question] Connectivity: is the grid 4- or 8-connected intentionally?](https://github.com/Erick-GR/grid-planning-playground/issues/3)
+4. [[enhancement] A* heuristic is barely more informed than Dijkstra](https://github.com/Erick-GR/grid-planning-playground/issues/4)
+5. [[performance] O(n²) neighbors search and O(n) BFS queue](https://github.com/Erick-GR/grid-planning-playground/issues/5)
+6. [[refactor] Dijkstra and A* share near-identical code; helpers are tripled](https://github.com/Erick-GR/grid-planning-playground/issues/6)
+7. [[reproducibility] No random seed; results cannot be reproduced](https://github.com/Erick-GR/grid-planning-playground/issues/7)
+8. [[bug] Minor defects: create_block crash, negative goal cost, unused parameter, stale docstring](https://github.com/Erick-GR/grid-planning-playground/issues/8)
+9. [[enhancement] Terrain generator lacks 2D coherence](https://github.com/Erick-GR/grid-planning-playground/issues/9)
 
 ## Authorship
 
