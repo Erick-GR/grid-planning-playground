@@ -17,10 +17,10 @@ independently to get hands-on intuition for the algorithms while the theory was 
 **Phase 1 — original exploratory notebook, published as-is.**
 
 The notebook is a lab notebook, not production code. It contains scratch cells, an old
-cell that raises a `TypeError` on purpose, and commented-out lines from earlier
-experiments. All of this is preserved intentionally as a snapshot of the original
-exploration. See [Known Issues](#known-issues) for a catalogued list of things to fix in
-later phases.
+cell that raises a `TypeError` because it predates the current `Maze` signature, and 
+commented-out lines from earlier experiments. All of this is preserved intentionally as 
+a snapshot of the original exploration. See [Known Issues](#known-issues) for a catalogued 
+list of things to fix in later phases.
 
 ## How to Run
 
@@ -36,7 +36,9 @@ jupyter notebook notebooks/maze.ipynb
 ```
 
 Run all cells in order. The main output is in the third cell (`maze = Maze(250, 250, ...)`),
-which generates the terrain and plots the three solution paths.
+which generates the terrain and plots the three solution paths. Consider that the aforementioned
+cell takes close to one minunte and a half to run (30s per algorithm). Also, the last cell is 
+failing, which is expected.
 
 ## Roadmap
 
